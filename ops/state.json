@@ -41,14 +41,19 @@
    "n": "第二國：澳洲（看回報與搜尋再決定）"
   },
   "M1": {
-   "s": "you",
+   "s": "done",
    "since": "2026-12-14",
-   "n": "YouTube 頻道：建立頁已填好（出國避雷地圖／@twabroadmap），等使用者按「建立頻道」"
+   "n": "頻道已建立：出國避雷地圖 @twabroadmap UCdaoQyEwHe6zk35-64EFZbw"
   },
   "K8": {
+   "s": "done",
+   "since": "2026-12-14",
+   "n": "頭像、橫幅、簡介、官網連結已發布；第一支 Shorts https://youtube.com/shorts/fD02O60httc 公開（背景音樂還沒加）；官網頁尾與追蹤頁加頻道連結"
+  },
+  "K9": {
    "s": "todo",
    "since": "2026-12-14",
-   "n": "頻道建好後：上傳 brand/avatar.png、brand/banner.png、簡介與官網連結；上傳第一支 brand/abroad_short1.mp4；官網頁尾加頻道連結"
+   "n": "第一支 Shorts 在 Studio 編輯器加 YouTube 音樂庫背景音樂"
   }
  },
  "log": [
@@ -73,9 +78,18 @@
    "q": ""
   }
  ],
- "topics": [],
- "channel": "",
+ "topics": [
+  "遊牧簽證 6 個月上限"
+ ],
+ "channel": "UCdaoQyEwHe6zk35-64EFZbw",
  "money_step": "0 流量",
  "goal_traffic": "建議值：30 天內（2027-01-13 前）首頁每日不重複訪客 50 人以上、收到 10 則經驗回報",
- "goal_money": "建議值：第一筆收入＝廣告或聯盟行銷（旅平險、eSIM、長租住宿）；之後接獵才顧問、移民與稅務專業人士刊登"
+ "goal_money": "建議值：第一筆收入＝廣告或聯盟行銷（旅平險、eSIM、長租住宿）；之後接獵才顧問、移民與稅務專業人士刊登",
+ "shorts": [
+  {
+   "d": "2026-12-14",
+   "topic": "遊牧簽證 6 個月就得走",
+   "url": "https://youtube.com/shorts/fD02O60httc"
+  }
+ ]
 }
