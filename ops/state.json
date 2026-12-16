@@ -16,9 +16,9 @@
    "n": "已查官方：日本台灣交流協會 2026 年版須知，2026-02 起最多 2 次；未領證或未使用原則上算 1 次"
   },
   "K3": {
-   "s": "todo",
-   "since": "2026-12-14",
-   "n": "查證：免簽身分遠端工作的官方說法。線索：內閣府國家戰略特區資料 chisou.go.jp RemoteWorker_1.pdf 寫海外企業員工邊遠端邊觀光以「短期滯在」入境、最長 90 天；moj 001422244.pdf 數位遊牧 Q&A 也要讀原文再改雷 2"
+   "s": "done",
+   "since": "2026-12-16",
+   "n": "已查官方：內閣府 RemoteWorker_1.pdf（海外公司員工邊遠端邊觀光＝短期滯在、最長 90 天）；外務省與交流協會寫不能有報酬、就業不適用免簽；入管廳遊牧問答沒提到短期滯在。雷 2、常見問題、四條路、30 秒檢查都已改"
   },
   "K4": {
    "s": "todo",
@@ -27,8 +27,8 @@
   },
   "K5": {
    "s": "doing",
-   "since": "2026-12-15",
-   "n": "每天一支；12/15 已發"
+   "since": "2026-12-16",
+   "n": "每天 2 支 A／B；12/16 A 已公開、B 排定 18:00"
   },
   "K6": {
    "s": "todo",
@@ -56,14 +56,14 @@
    "n": "第一支 Shorts 已加 Spring In My Step，重開編輯器確認"
   },
   "K10": {
-   "s": "todo",
-   "since": "2026-12-15",
-   "n": "Search Console 的 sitemap 顯示無法擷取（12/14 讀取，網址本身 200），明天再看"
+   "s": "doing",
+   "since": "2026-12-16",
+   "n": "12/16 重新提交 sitemap 成功，狀態仍是無法擷取（Google 還沒重讀），明天再看"
   },
   "K11": {
-   "s": "todo",
-   "since": "2026-12-15",
-   "n": "2026-10-01 在留手續費調整、永住許可指引改版：先找入管廳原文，再寫進規定變動或新雷"
+   "s": "doing",
+   "since": "2026-12-16",
+   "n": "手續費已查官方並寫進規定變動（moj 001469198.pdf：1 年 33,000、3 年 64,000、5 年 75,000、永住 200,000 日圓）；永住許可指引改版還沒查"
   },
   "K12": {
    "s": "todo",
@@ -74,9 +74,46 @@
    "s": "you",
    "since": "2026-12-15",
    "n": "YouTube 頻道做一次性驗證，說明欄外部連結才可以點（Studio 設定→頻道→功能使用資格）"
+  },
+  "K13": {
+   "s": "todo",
+   "since": "2026-12-16",
+   "n": "JESTA 事前線上審查（媒體說 2028 年度、台灣免簽旅客也要）：找入管廳原文，適合當新雷與文章"
+  },
+  "K14": {
+   "s": "todo",
+   "since": "2026-12-16",
+   "n": "下一篇候選：日本永住費用 20 萬日圓、在留手續費怎麼算（官方資料已在手）"
   }
  },
  "log": [
+  {
+   "d": "2026-12-16",
+   "done": [
+    "K3 查到官方原文",
+    "K11 手續費寫進規定變動",
+    "文章：免簽去日本可以遠端工作嗎",
+    "Shorts A REFdh6u_riM 公開",
+    "Shorts B 1GBaQCJ4aGA 排定 18:00",
+    "兩支都加背景音樂",
+    "重新提交 sitemap"
+   ],
+   "stuck": [
+    {
+     "id": "M2",
+     "why": "頻道驗證要本人做"
+    }
+   ],
+   "next": [
+    "22:00 確認 B 已公開、兩支音訊軌還在",
+    "K4",
+    "K14",
+    "K13",
+    "K12"
+   ],
+   "fix": "昨天那支平均只看 34.6%：今天縮到 13.4 秒、每 2.2 秒換一個答案、第一格就有完整問題。旁觀者：「沒寫到」要寫明不等於可以、國外客戶的錢算不算報酬要講、兩條路都不符合的人怎麼辦，三點都改了",
+   "q": "今日無新變動（過去 48 小時沒查到官方新公告）；前三名研究跳過（影片 2 支、最高 46 次）。Chrome 上傳前多半停在別的頻道，youtube.com/channel_switcher 會轉到 /account，用 find 點「出國避雷地圖 @twabroadmap」就能切。B 用 Studio「安排時間」排今天 18:00，一趟就能做完兩支"
+  },
   {
    "d": "2026-12-15",
    "done": [
@@ -125,7 +162,8 @@
  ],
  "topics": [
   "遊牧簽證 6 個月上限",
-  "日本打工度假第二次、沒去成也算一次"
+  "日本打工度假第二次、沒去成也算一次",
+  "免簽去日本可以遠端工作嗎（三種情況）"
  ],
  "channel": "UCdaoQyEwHe6zk35-64EFZbw",
  "money_step": "0 流量",
@@ -135,22 +173,102 @@
   {
    "d": "2026-12-14",
    "topic": "遊牧簽證 6 個月就得走",
-   "url": "https://youtube.com/shorts/fD02O60httc"
+   "url": "https://youtube.com/shorts/fD02O60httc",
+   "id": "fD02O60httc",
+   "style": "單支",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 12,
+   "views_asof": "2026-12-16"
   },
   {
    "d": "2026-12-15",
    "topic": "打工度假考上沒去也算一次",
-   "url": "https://youtube.com/shorts/wl8CYe6SyGw"
+   "url": "https://youtube.com/shorts/wl8CYe6SyGw",
+   "id": "wl8CYe6SyGw",
+   "style": "單支",
+   "views_24h": 46,
+   "views_7d": null,
+   "views_latest": 46,
+   "views_asof": "2026-12-16"
+  },
+  {
+   "d": "2026-12-16",
+   "id": "REFdh6u_riM",
+   "topic": "免簽去日本可以遠端工作嗎",
+   "url": "https://youtube.com/shorts/REFdh6u_riM",
+   "style": "A",
+   "style_note": "問句開頭、深藍、護照頁蓋章",
+   "views_24h": null,
+   "views_7d": null
+  },
+  {
+   "d": "2026-12-16",
+   "id": "1GBaQCJ4aGA",
+   "topic": "免簽去日本可以遠端工作嗎",
+   "url": "https://youtube.com/shorts/1GBaQCJ4aGA",
+   "style": "B",
+   "style_note": "數字 90 天開頭、朱紅、90 格日曆變色；18:00 公開",
+   "views_24h": null,
+   "views_7d": null
   }
  ],
  "articles": [
   {
    "d": "2026-12-15",
    "topic": "日本打工度假可以申請第二次嗎",
-   "url": "https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html"
+   "url": "https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html",
+   "keyword": "日本打工度假 第二次",
+   "short": "wl8CYe6SyGw",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "asof": "2026-12-14"
+  },
+  {
+   "d": "2026-12-16",
+   "topic": "免簽去日本可以遠端工作嗎",
+   "keyword": "免簽 日本 遠端工作",
+   "url": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
+   "short": [
+    "REFdh6u_riM",
+    "1GBaQCJ4aGA"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-16",
+   "asof": "2026-12-14"
   }
  ],
  "metrics": [
+  {
+   "d": "2026-12-16",
+   "asof": "2026-12-16 12:20",
+   "site_visits": {
+    "2026-12-15": 10,
+    "2026-12-16": 4
+   },
+   "yt_views_total": 58,
+   "yt_views_prev": 5,
+   "yt_subs": 1,
+   "yt_subs_change": 1,
+   "yt_videos": 3,
+   "top_video": {
+    "id": "wl8CYe6SyGw",
+    "views": 46,
+    "avg_watched": "34.6%"
+   },
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "asof": "2026-12-14"
+   },
+   "trend7": "上線第 3 天，無前 7 天可比"
+  },
   {
    "d": "2026-12-15",
    "asof": "2026-12-15 12:30",
@@ -169,37 +287,80 @@
   }
  ],
  "gate": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "passed": false,
-  "site": "2/1000",
-  "yt": "5（累計）/1000",
+  "site": "10/1000（12/15 整天）",
+  "yt": "約 53/1000（累計 5→58）",
   "days": "0/7",
-  "top_video": "5/10000"
+  "top_video": "46/10000"
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "1GBaQCJ4aGA",
+   "do": "22:00 確認已自動公開，是就把 run.ok 改 true（音樂 12:24 已確認）"
+  }
+ ],
  "music_used": [
+  {
+   "d": "2026-12-16",
+   "v": "REFdh6u_riM",
+   "song": "Get Outside!",
+   "style": "輕快旅行感",
+   "views": 0
+  },
+  {
+   "d": "2026-12-16",
+   "v": "1GBaQCJ4aGA",
+   "song": "Bike Rides",
+   "style": "輕快旅行感",
+   "views": 0
+  },
   {
    "d": "2026-12-15",
    "v": "wl8CYe6SyGw",
    "song": "Sunny Travel",
    "style": "輕快旅行感",
-   "views": 0
+   "views": 46
   },
   {
    "d": "2026-12-15",
    "v": "fD02O60httc",
    "song": "Spring In My Step",
    "style": "輕快旅行感",
-   "views": 5
+   "views": 12
   }
  ],
  "music_missing": 0,
  "run": {
-  "d": "2026-12-15",
+  "d": "2026-12-16",
   "slot": "12:00",
-  "ok": true,
-  "why": "文章、Shorts、背景音樂三件都完成；重開編輯器確認兩支都有音訊軌",
-  "article": "https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html",
-  "short": "https://youtube.com/shorts/wl8CYe6SyGw"
- }
+  "ok": false,
+  "why": "文章、A 支已上線；B 支已上傳並排定今天 18:00 自動公開，兩支音樂都已處理完、重開編輯器確認音訊軌在。B 公開後才算成功，22:00 確認",
+  "article": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
+  "short": [
+   "https://youtube.com/shorts/REFdh6u_riM",
+   "https://youtube.com/shorts/1GBaQCJ4aGA"
+  ]
+ },
+ "seo_list": [
+  {
+   "title": "日本打工度假可以申請第二次嗎",
+   "url": "https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html",
+   "d": "2026-12-15",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
+  },
+  {
+   "title": "免簽去日本可以遠端工作嗎",
+   "url": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
+   "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
+  }
+ ],
+ "subs": 1
 }

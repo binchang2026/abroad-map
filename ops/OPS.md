@@ -19,3 +19,7 @@
 - 名稱：出國避雷地圖；代稱：@twabroadmap
 - 簡介：出國前先看。幫要去日本遠端工作、數位遊牧、打工度假的台灣人整理常見的雷，每條規定附官方來源與查核日。30 秒檢查你該走哪條路 → https://binchang2026.github.io/abroad-map/
 - 第一支影片標題：去日本遠端工作，6 個月就得走？數位遊牧簽證 3 個雷；說明欄第一行官網、第二行 https://binchang2026.github.io/abroad-map/track.html#s-lei-4
+
+## 影片 A／B 範本
+- ops/video_ab.html：同一份範本，網址尾巴 #A（護照蓋章）、#B（90 格日曆）；改 S 陣列就能換題。用 Playwright 逐格呼叫 window.setT(t)，30fps。
+- B 支用 Studio「安排時間」排當天稍晚，同一趟就能做完；上傳後照樣進編輯器加音樂。
