@@ -28,7 +28,7 @@
   "K5": {
    "s": "doing",
    "since": "2026-12-16",
-   "n": "每天 2 支 A／B；12/16 A 已公開、B 排定 18:00"
+   "n": "每天 2 支 A／B；12/16 兩支都已公開"
   },
   "K6": {
    "s": "todo",
@@ -96,7 +96,8 @@
     "Shorts A REFdh6u_riM 公開",
     "Shorts B 1GBaQCJ4aGA 排定 18:00",
     "兩支都加背景音樂",
-    "重新提交 sitemap"
+    "重新提交 sitemap",
+    "22:00 那趟（延後到 12/17 09:09）確認 A、B 都已公開"
    ],
    "stuck": [
     {
@@ -105,7 +106,7 @@
     }
    ],
    "next": [
-    "22:00 確認 B 已公開、兩支音訊軌還在",
+    "12/17 中午補 24 小時觀看再比 A／B；目前 A 246（上線約 21 小時）、B 140（約 15 小時），時間不同先不下結論",
     "K4",
     "K14",
     "K13",
@@ -200,7 +201,9 @@
    "style": "A",
    "style_note": "問句開頭、深藍、護照頁蓋章",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views_latest": 246,
+   "views_asof": "2026-12-17 09:10"
   },
   {
    "d": "2026-12-16",
@@ -210,7 +213,9 @@
    "style": "B",
    "style_note": "數字 90 天開頭、朱紅、90 格日曆變色；18:00 公開",
    "views_24h": null,
-   "views_7d": null
+   "views_7d": null,
+   "views_latest": 140,
+   "views_asof": "2026-12-17 09:10"
   }
  ],
  "articles": [
@@ -292,28 +297,23 @@
   "site": "10/1000（12/15 整天）",
   "yt": "約 53/1000（累計 5→58）",
   "days": "0/7",
-  "top_video": "46/10000"
+  "top_video": "246/10000"
  },
- "queue": [
-  {
-   "id": "1GBaQCJ4aGA",
-   "do": "22:00 確認已自動公開，是就把 run.ok 改 true（音樂 12:24 已確認）"
-  }
- ],
+ "queue": [],
  "music_used": [
   {
    "d": "2026-12-16",
    "v": "REFdh6u_riM",
    "song": "Get Outside!",
    "style": "輕快旅行感",
-   "views": 0
+   "views": 246
   },
   {
    "d": "2026-12-16",
    "v": "1GBaQCJ4aGA",
    "song": "Bike Rides",
    "style": "輕快旅行感",
-   "views": 0
+   "views": 140
   },
   {
    "d": "2026-12-15",
@@ -333,9 +333,9 @@
  "music_missing": 0,
  "run": {
   "d": "2026-12-16",
-  "slot": "12:00",
-  "ok": false,
-  "why": "文章、A 支已上線；B 支已上傳並排定今天 18:00 自動公開，兩支音樂都已處理完、重開編輯器確認音訊軌在。B 公開後才算成功，22:00 確認",
+  "slot": "22:00",
+  "ok": true,
+  "why": "12/16 文章與 A／B 兩支都已公開（B 於 18:00 自動公開），不補跑。22:00 這趟延後到 12/17 09:09 才執行",
   "article": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
   "short": [
    "https://youtube.com/shorts/REFdh6u_riM",
