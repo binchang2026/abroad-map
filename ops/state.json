@@ -57,8 +57,8 @@
   },
   "K10": {
    "s": "doing",
-   "since": "2026-12-16",
-   "n": "12/16 重新提交 sitemap 成功，狀態仍是無法擷取（Google 還沒重讀），明天再看"
+   "since": "2026-12-17",
+   "n": "sitemap 仍無法擷取（Google 12/16 讀過）；12/15 與 12/17 兩篇查過都未收錄（Google 無法辨識的網址）；12/17 要求建立索引被擋：超過單日配額。明天第一件事先送首頁與 12/15 那篇"
   },
   "K11": {
    "s": "doing",
@@ -76,17 +76,53 @@
    "n": "YouTube 頻道做一次性驗證，說明欄外部連結才可以點（Studio 設定→頻道→功能使用資格）"
   },
   "K13": {
-   "s": "todo",
-   "since": "2026-12-16",
-   "n": "JESTA 事前線上審查（媒體說 2028 年度、台灣免簽旅客也要）：找入管廳原文，適合當新雷與文章"
+   "s": "done",
+   "since": "2026-12-17",
+   "n": "已查官方：moj 001464339.pdf（每次新入境都要認證、台灣居民在內、申請與通過時收手續費、最晚 2029-03-31 上路）、001467575.pdf（目標 2028 年度）；第 7 顆雷與文章已上線。費用、有效期限、申請網站官方未公布，之後追"
   },
   "K14": {
    "s": "todo",
    "since": "2026-12-16",
    "n": "下一篇候選：日本永住費用 20 萬日圓、在留手續費怎麼算（官方資料已在手）"
+  },
+  "K15": {
+   "s": "todo",
+   "since": "2026-12-17",
+   "n": "Shorts 推到非台灣觀眾：12/16 A 的搜尋字詞是印尼文、97.3% 直接滑掉。已設影片語言中文（台灣）與標籤；連看 3 天，仍偏離就改標題與前 2 秒"
   }
  },
  "log": [
+  {
+   "d": "2026-12-17",
+   "done": [
+    "K13 查到 JESTA 官方原文",
+    "第 7 顆雷、規定變動、常見問題、資料來源都補上",
+    "文章：JESTA 是什麼？台灣人去日本要先申請嗎",
+    "Shorts A LykaATs_eC0 公開",
+    "Shorts B rXvfd07l_nQ 排定 18:00",
+    "兩支都加背景音樂"
+   ],
+   "stuck": [
+    {
+     "id": "M2",
+     "why": "頻道驗證要本人做"
+    },
+    {
+     "id": "K10",
+     "why": "要求建立索引超過單日配額"
+    }
+   ],
+   "next": [
+    "22:00 確認 B 已公開",
+    "補 12/16 B 的 24 小時觀看（18:00 後）再定輸贏",
+    "送索引要求",
+    "K12",
+    "K14",
+    "K4"
+   ],
+   "fix": "12/16：A 24 小時 251 次、看下去 2.7%；B 約 18 小時 140 次、看下去 4.6%。A 觀看多、B 留人多，但兩支都超過 95% 直接滑掉，樣本小先不定輸贏。今天 A 沿用護照蓋章，B 改看板翻牌、答案留在畫面。旁觀者：免簽順便遠端工作算不算要講清楚，已補進文章「你要不要辦」",
+   "q": "今日無新變動（過去 48 小時沒查到官方新公告；JESTA 是 5 月已通過的法律，今天補上）。內建瀏覽器切到本頻道後 Studio 仍 403、停在 Voice Beast（疑似同時有別的排程在用），改用 Chrome 新分頁完成上傳、音樂與讀數字。音樂庫選歌要看圖示：CC 的要註明出處，改選 YouTube 圖示的"
+  },
   {
    "d": "2026-12-16",
    "done": [
@@ -164,7 +200,8 @@
  "topics": [
   "遊牧簽證 6 個月上限",
   "日本打工度假第二次、沒去成也算一次",
-  "免簽去日本可以遠端工作嗎（三種情況）"
+  "免簽去日本可以遠端工作嗎（三種情況）",
+  "JESTA 免簽事前審查：現在不用、每次都要、費用沒公布"
  ],
  "channel": "UCdaoQyEwHe6zk35-64EFZbw",
  "money_step": "0 流量",
@@ -180,7 +217,7 @@
    "views_24h": null,
    "views_7d": null,
    "views_latest": 12,
-   "views_asof": "2026-12-16"
+   "views_asof": "2026-12-17 12:15"
   },
   {
    "d": "2026-12-15",
@@ -191,7 +228,7 @@
    "views_24h": 46,
    "views_7d": null,
    "views_latest": 46,
-   "views_asof": "2026-12-16"
+   "views_asof": "2026-12-17 12:15"
   },
   {
    "d": "2026-12-16",
@@ -200,10 +237,11 @@
    "url": "https://youtube.com/shorts/REFdh6u_riM",
    "style": "A",
    "style_note": "問句開頭、深藍、護照頁蓋章",
-   "views_24h": null,
+   "views_24h": 251,
    "views_7d": null,
-   "views_latest": 246,
-   "views_asof": "2026-12-17 09:10"
+   "views_latest": 251,
+   "views_asof": "2026-12-17 12:19",
+   "stayed": "2.7%"
   },
   {
    "d": "2026-12-16",
@@ -215,7 +253,32 @@
    "views_24h": null,
    "views_7d": null,
    "views_latest": 140,
-   "views_asof": "2026-12-17 09:10"
+   "views_asof": "2026-12-17 12:19",
+   "stayed": "4.6%"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "LykaATs_eC0",
+   "topic": "JESTA 免簽事前審查",
+   "url": "https://youtube.com/shorts/LykaATs_eC0",
+   "style": "A",
+   "style_note": "問句開頭、深藍、護照頁蓋章（沿用昨天觀看較高的版型）；約 12:14 公開",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 0,
+   "views_asof": "2026-12-17 12:22"
+  },
+  {
+   "d": "2026-12-17",
+   "id": "rXvfd07l_nQ",
+   "topic": "JESTA 免簽事前審查",
+   "url": "https://youtube.com/shorts/rXvfd07l_nQ",
+   "style": "B",
+   "style_note": "提醒句「先別付錢」開頭、深藍、機場看板翻牌、四題答案留在畫面；排 18:00 公開",
+   "views_24h": null,
+   "views_7d": null,
+   "views_latest": 0,
+   "views_asof": "2026-12-17 12:22"
   }
  ],
  "articles": [
@@ -229,8 +292,9 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-16",
-   "asof": "2026-12-14"
+   "read": "2026-12-17",
+   "asof": "2026-12-15",
+   "index": "12/17 查：未收錄；要求建立索引被擋（超過單日配額）"
   },
   {
    "d": "2026-12-16",
@@ -245,11 +309,54 @@
    "clicks": 0,
    "pos": null,
    "tag": "⚪",
-   "read": "2026-12-16",
-   "asof": "2026-12-14"
+   "read": "2026-12-17",
+   "asof": "2026-12-15"
+  },
+  {
+   "d": "2026-12-17",
+   "topic": "JESTA 是什麼？台灣人去日本要先申請嗎",
+   "keyword": "JESTA 台灣",
+   "url": "https://binchang2026.github.io/abroad-map/japan-jesta-taiwan.html",
+   "short": [
+    "LykaATs_eC0",
+    "rXvfd07l_nQ"
+   ],
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪",
+   "read": "2026-12-17",
+   "asof": "2026-12-15",
+   "index": "12/17 查：未收錄；要求建立索引被擋（超過單日配額）"
   }
  ],
  "metrics": [
+  {
+   "d": "2026-12-17",
+   "asof": "2026-12-17 12:20",
+   "site_visits": {
+    "2026-12-15": 10,
+    "2026-12-16": 4
+   },
+   "yt_views_total": 449,
+   "yt_views_prev": 58,
+   "yt_subs": 1,
+   "yt_subs_change": 0,
+   "yt_videos": 5,
+   "yt_scheduled": 1,
+   "top_video": {
+    "id": "REFdh6u_riM",
+    "views": 251,
+    "stayed": "2.7%"
+   },
+   "gsc": {
+    "impr": 0,
+    "clicks": 0,
+    "asof": "2026-12-15"
+   },
+   "comments_unanswered": 0,
+   "trend7": "上線第 4 天，無前 7 天可比"
+  },
   {
    "d": "2026-12-16",
    "asof": "2026-12-16 12:20",
@@ -292,21 +399,46 @@
   }
  ],
  "gate": {
-  "d": "2026-12-16",
+  "d": "2026-12-17",
   "passed": false,
-  "site": "10/1000（12/15 整天）",
-  "yt": "約 53/1000（累計 5→58）",
+  "site": "4/1000（12/16 整天）",
+  "yt": "約 391/1000（累計 58→449）",
   "days": "0/7",
-  "top_video": "246/10000"
+  "top_video": "251/10000"
  },
- "queue": [],
+ "queue": [
+  {
+   "what": "要求建立索引",
+   "urls": [
+    "https://binchang2026.github.io/abroad-map/",
+    "https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html",
+    "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
+    "https://binchang2026.github.io/abroad-map/japan-jesta-taiwan.html"
+   ],
+   "why": "12/17 超過單日配額"
+  }
+ ],
  "music_used": [
+  {
+   "d": "2026-12-17",
+   "v": "LykaATs_eC0",
+   "song": "Travel Light（1:41，免註明出處）",
+   "style": "輕快旅行感",
+   "views": 0
+  },
+  {
+   "d": "2026-12-17",
+   "v": "rXvfd07l_nQ",
+   "song": "Road Trip（4:54，免註明出處）",
+   "style": "輕快旅行感",
+   "views": 0
+  },
   {
    "d": "2026-12-16",
    "v": "REFdh6u_riM",
    "song": "Get Outside!",
    "style": "輕快旅行感",
-   "views": 246
+   "views": 251
   },
   {
    "d": "2026-12-16",
@@ -332,14 +464,14 @@
  ],
  "music_missing": 0,
  "run": {
-  "d": "2026-12-16",
-  "slot": "22:00",
-  "ok": true,
-  "why": "12/16 文章與 A／B 兩支都已公開（B 於 18:00 自動公開），不補跑。22:00 這趟延後到 12/17 09:09 才執行",
-  "article": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
+  "d": "2026-12-17",
+  "slot": "12:00",
+  "ok": false,
+  "why": "文章、A 支已上線；B 支已上傳並排定今天 18:00 自動公開，兩支音樂都已處理完、重開編輯器確認音訊軌在。B 公開後才算成功，22:00 確認",
+  "article": "https://binchang2026.github.io/abroad-map/japan-jesta-taiwan.html",
   "short": [
-   "https://youtube.com/shorts/REFdh6u_riM",
-   "https://youtube.com/shorts/1GBaQCJ4aGA"
+   "https://youtube.com/shorts/LykaATs_eC0",
+   "https://youtube.com/shorts/rXvfd07l_nQ"
   ]
  },
  "seo_list": [
@@ -356,6 +488,15 @@
    "title": "免簽去日本可以遠端工作嗎",
    "url": "https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html",
    "d": "2026-12-16",
+   "impr": 0,
+   "clicks": 0,
+   "pos": null,
+   "tag": "⚪"
+  },
+  {
+   "title": "JESTA 是什麼？台灣人去日本要先申請嗎",
+   "url": "https://binchang2026.github.io/abroad-map/japan-jesta-taiwan.html",
+   "d": "2026-12-17",
    "impr": 0,
    "clicks": 0,
    "pos": null,
