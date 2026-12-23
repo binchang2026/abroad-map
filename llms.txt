@@ -40,7 +40,7 @@
 
 查核日 2026-12-23：日本年金機構寫明，住在日本、20 歲以上 60 歲未滿的人（外國人也是）要加入國民年金；國民年金第 1、3 號被保險者排除的「特定活動」舉例為醫療滯在、觀光等長期滯在；保費 2026 年 4 月到 2027 年 3 月每月 17,920 日圓，繳不起可申請免除或納付猶予。脫退一時金：日本國籍以外、繳滿 6 個月、未滿 10 年受給資格，於沒有日本住址後 2 年內申請；最後繳費月在 2026 年 4 月到 2027 年 3 月者，6–11 個月 53,760 日圓、12–17 個月 107,520 日圓、60 個月以上上限 537,600 日圓；出國前可在住民票轉出（預定）日以後提出；領取後之前的日本年金加入期間全部消失；國民年金的脫退一時金不預扣稅。過去 48 小時日本入管廳無新公告，入境卡加問法令遵守意思的省令仍未見正式公布（草案預定 12 月公布、2027 年 1 月實施）。
 
-- [張原賓](https://binchang2026.github.io/abroad-map/author.html): 出國避雷地圖的內容負責人張原賓：製造業現場 10 年、待過 5 個國家。這一頁說明他是誰、本站內容怎麼整理、發現錯誤怎麼回報。
+- [Bin Chang](https://binchang2026.github.io/abroad-map/author.html): Who edits this site, how the content is checked, and how to report an error.
 
 ## Related sites (same editor)
 - [Taiwan Store Map](https://taiwan-store-map.github.io/): convenience store guide by country
