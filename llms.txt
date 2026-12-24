@@ -2,7 +2,7 @@
 > 幫台灣人出國前先避開簽證、生活、長住的常見雷。第一站：日本遠端工作與數位遊牧。每條規定附官方來源與查核日。
 
 - [首頁：30 秒檢查你適合哪條路](https://binchang2026.github.io/abroad-map/)
-- [日本遠端工作避雷追蹤：11 顆雷、四條路比較、城市指標、規定變動、常見問題、資料來源](https://binchang2026.github.io/abroad-map/track.html)
+- [日本遠端工作避雷追蹤：12 顆雷、四條路比較、城市指標、規定變動、常見問題、資料來源](https://binchang2026.github.io/abroad-map/track.html)
 - [日本打工度假可以申請第二次嗎？次數怎麼算、申請時間、文件](https://binchang2026.github.io/abroad-map/japan-working-holiday-second.html)
 - [免簽去日本可以遠端工作嗎？三種情況、官方文件怎麼寫](https://binchang2026.github.io/abroad-map/japan-visa-free-remote-work.html)
 - [JESTA 是什麼？台灣人去日本要先申請嗎？上路時間、每次都要認證、費用](https://binchang2026.github.io/abroad-map/japan-jesta-taiwan.html)
@@ -44,3 +44,5 @@
 
 ## Related sites (same editor)
 - [Taiwan Store Map](https://taiwan-store-map.github.io/): convenience store guide by country
+
+查核日 2026-12-24：日本免稅店制度 2026 年 11 月 1 日起改成退稅方式（リファンド方式）：免稅店先收含稅價，購買者在購買日起 90 天內出境時於機場或港口接受海關確認，店家確認海關資料後才退還消費稅；沒有新舊制並用期；同一筆購買紀錄只要 1 件未經海關確認，整筆都不免稅；購入後寄送海外的「別送」2025 年 3 月 31 日已取消（日本觀光廳、國稅廳）。過去 48 小時日本入管廳無新公告；入境卡加問法令遵守意思的省令仍未見正式公布（草案預定 12 月公布、2027 年 1 月實施）；日本台灣交流協會 2027 年打工度假申請期間尚未公告。
