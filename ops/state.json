@@ -691,8 +691,8 @@
    "style_note": "排定 12/28 20:00",
    "views_24h": null,
    "views_7d": null,
-   "views_latest": null,
-   "views_asof": null
+   "views_latest": 51,
+   "views_asof": "2026-12-29 15:38"
   },
   {
    "d": "2026-12-14",
@@ -1063,6 +1063,38 @@
   }
  ],
  "metrics": [
+  {
+   "d": "2026-12-29",
+   "slot": "15:35",
+   "asof": "2026-12-29 15:38",
+   "site_visits": {
+    "2026-12-26": 6,
+    "2026-12-27": 10,
+    "2026-12-28": 3
+   },
+   "site_note": "12/29 到 15:38 沒有紀錄",
+   "yt_views_total": 638,
+   "yt_subs": 1,
+   "yt_videos": 9,
+   "yt_latest": [
+    "TuZ_2P5jz-U",
+    51
+   ],
+   "gsc": {
+    "src": "SEO 官方資料試算表 2026-12-29 15:37",
+    "range": "2026-11-30～2026-12-27",
+    "impr": 2,
+    "clicks": 0,
+    "pos": 2.0,
+    "sitemap_urls": 14,
+    "indexed_pages": 11,
+    "not_indexed": {
+     "australia-working-holiday-second-visa-2027.html": "已檢索未編入",
+     "author.html": "無法辨識",
+     "japan-visa-free-remote-work.html": "無法辨識"
+    }
+   }
+  },
   {
    "d": "2026-12-27",
    "slot": "12:00",
@@ -1570,7 +1602,7 @@
   "d": "2026-12-29",
   "slot": "13:35",
   "ok": true,
-  "why": "明天影片已排定、常見問題補 1 題；網站人數與 Search Console 這一趟未檢查"
+  "why": "明天影片已排定、常見問題補 1 題；網站人數與 Search Console 這一趟未檢查；15:35 補讀：12/28 網站 3 人，Google 收錄 11/14 頁"
  },
  "seo_list": [
   {
